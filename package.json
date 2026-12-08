@@ -1,0 +1,13 @@
+{
+  "name": "vault-resumen",
+  "version": "0.1.0",
+  "description": "Resumen semanal de un vault de Obsidian: notas nuevas y modificadas, enlaces rotos, tareas abiertas y notas huérfanas. Sin dependencias.",
+  "type": "module",
+  "bin": { "vault-resumen": "bin/vault-resumen.js" },
+  "files": ["bin", "src"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/M4k0y/vault-resumen.git" },
+  "license": "MIT",
+  "keywords": ["obsidian", "vault", "wikilinks", "markdown", "cli", "español"]
+}
